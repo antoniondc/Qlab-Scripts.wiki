@@ -1,51 +1,51 @@
-# Menu
-- [[Home]]
-- [[Installation]]
-- [[Global Syntax]]
-- [[Template]]
-- [[License]]
-- [[RoadMap]]
-- [[Scripts]]
-	- Controle
-		- [[Applications]]
-			- Apple music
-			- Phillips Neo
-			- Qlab
-			- Spotify
-			- Reaper
-			- Logic Pro
-		- [[Desk Control]]
-			- A&H
-			- DiGiCo
-			- ETC EOS
-			- MIDI
-			- OSC
-			- Yamaha
-	- Core
-		- [[Applescript Utilities.applescript]]
-		- [[Download and compile script.applescript]]
-		- [[Import scripts as cues or linked.applescript]]
-	- Cue
-		- [[Add Cue.applescript]] - Cria qualquer tipo de cue existente no qlab, configurando o Target de maneira inteligente.
-		- [[Add Fade.applescript]] - Cria um fade (in, out, crossfade) a partir da seleção atual.
-		- Inspector
-			- Audio Level
-				- [[Level Normalize.applescript]] - Normaliza o audio a partir dos cues selecionados utilizando a biblioteca
-				- [[Set Level.applescript]] - Script que manipula os volumes dos input e output do cue selecionado
-				- [[Route cues to template.applescript]] - Script que aplica templates de "Audio Level" a partir do cue selecionado (Audio, Video, Fade) facilitando o patch de audio.
-			- Basics
-				- [[Renumber select cues.applescript]]
-				- [[Remove File Extension From Name.applescript]]
-				- [[Reveal target audio file in finder.applescript]]
-				- [[Skip Disarmed Cues.applescript]]
-			- Time & Loops
-				- [[Toggle Infinite Loop.applescript]]
-				- [[Trim Audio Silence.applescript]] - A partir dos Audio cues selecionados o script modifica o start time e o end time do cue selecionado
-	- SFX Variations
-	- Utilities
-		- [[Import and export csv.applescript]]
-		- [[Move to Cut List.applescript]]
-		- [[Save New Version.applescript]]
-		- [[Soundcheck.applescript]]
+**[🎛️ Home](Home)** · [All guides](Contents)
 
-=================== < [Back To Repo](https://github.com/antoniondc/Qlab-Scripts) > ===================
+**🚀 Start**
+
+- [Quick Start](Quick-Start)
+- [Installation](Installation)
+- [Manager](Manager)
+- [Import](Import)
+- [Templates](Templates)
+
+**🎚 Operation**
+
+- [Running Scripts](Running-Scripts)
+- [Shortcuts](Shortcuts)
+- [Execution Modes](Execution-Modes)
+- [Customizing Recalls](Customizing-Recalls)
+- [Configuration](Configuration)
+- [Audio Matrix](Audio-Matrix)
+- [Exchange](Exchange)
+
+**📚 Reference**
+
+- [Scripts](Scripts)
+- [Recalls](Recalls)
+- [Compatibility](Compatibility)
+- [Defaults](Defaults)
+
+**🛟 Maintenance**
+
+- [Updates](Updates)
+- [Update Plan](Update-Plan)
+- [Recovery](Recovery)
+- [Troubleshooting](Troubleshooting)
+
+**🧩 Development**
+
+- [Architecture](Architecture)
+- [Utilities](Utilities)
+- [Coding Standards](Coding-Standards)
+- [First Script](First-Script)
+- [Creating a Recall](Creating-a-Recall)
+- [Testing](Testing)
+- [Building](Building)
+- [Documentation](Documentation)
+- [Contributing](Contributing)
+
+**📋 Project**
+
+- [Project](Project)
+- [Roadmap](Roadmap)
+- [QLab 3](QLab-3)

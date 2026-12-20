@@ -1,0 +1,93 @@
+---
+title: "Navigate Cues"
+type: "script"
+category: "View"
+description: "Selects cues by state, color, output or shared target."
+version: "3.6"
+author: "Antonio Nunes"
+status: "unclassified"
+qlab: ["4", "5"]
+dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+permissions: ["Automation (QLab)"]
+separate_process: false
+tags: ["qlab", "script", "view"]
+---
+
+[Home](Home)  ›  [Scripts](Scripts)
+
+# 👁️ Navigate Cues
+
+Selects cues by state, color, output or shared target.
+
+`QLab 4` `QLab 5` · `v3.6` · [Unclassified](Compatibility)
+
+| Before you run | Setup |
+|---|---|
+| 🎯 Scope | Cue filter or reference cue |
+| ▶️ Entry | [9 presets](Recalls) · Edit only |
+| ⚙️ Separate Process | false |
+| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+
+## 🚀 Quick start
+
+1. Select a reference cue for shared-target searches or use **Navigate Broken Cue** for a diagnostic pass.
+2. Check the next match. Change `USER_DIRECTION` to reverse the search.
+
+> ⚠️ For output searches check `USER_OUTPUT_COLUMN` and `USER_THRESH`. Selection changes can affect a linked playhead.
+
+
+<details>
+<summary><strong>🔗 Recall settings · 9</strong></summary>
+
+| Source | Policy | Explicit values |
+|---|---|---|
+| [Navigate Audio Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate%20Audio%20Cue.applescript) | Edit only | `USER_CUE_MODE="AUDIO"` |
+| [Navigate Broken Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate%20Broken%20Cue.applescript) | Edit only | `USER_CUE_MODE="BROKEN"` |
+| [Navigate Color Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate%20Color%20Cue.applescript) | Edit only | `USER_CUE_MODE="COLOR"` |
+| [Navigate Loaded Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate%20Loaded%20Cue.applescript) | Edit only | `USER_CUE_MODE="LOADED"` |
+| [Navigate Output Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate%20Output%20Cue.applescript) | Edit only | `USER_CUE_MODE="OUTPUT"` |
+| [Navigate Paused Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate%20Paused%20Cue.applescript) | Edit only | `USER_CUE_MODE="PAUSED"` |
+| [Navigate Running Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate%20Running%20Cue.applescript) | Edit only | `USER_CUE_MODE="RUNNING"` |
+| [Navigate Video Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate%20Video%20Cue.applescript) | Edit only | `USER_CUE_MODE="VIDEO"` |
+| [Navigate](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Navigate.applescript) | Edit only | Library or script defaults |
+
+</details>
+
+<details>
+<summary><strong>⚙️ Configuration</strong></summary>
+
+[Library defaults](Configuration) for shared keys. A script or Recall can override them. Check the preset above before editing.
+
+| Key | Library value | Purpose |
+|---|---|---|
+| `NAVCUES_POPUP` | `true` | Show navigation choices |
+| `USER_PRESELECT_CUE` | `true` | Preselect the next or previous match |
+| `USER_INCLUDE_INDIRECT_MEDIA` | `false` | Include media reached through a target |
+| `USER_DIRECTION` | `"forward"` | Search forward or previous |
+| `USER_CUE_MODE` | `"SHARED"` | Filter by target, status, media type or output |
+| `USER_OUTPUT_COLUMN` | `1` | Output column to inspect |
+| `USER_THRESH` | `-100` | Output search threshold in dB |
+
+</details>
+
+<details>
+<summary><strong>🛠️ Implementation and requirements</strong></summary>
+
+| Source | Version | Separate | Permissions | Dependencies |
+|---|---|---|---|---|
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Navigate%20Cues.applescript) | 3.6 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Navigate%20Cues.applescript) | 3.6 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+
+Author credits · Antonio Nunes
+
+Installed file · `View/Navigate Cues.scpt`
+
+Initializers · `initNavigationConfig()`
+
+</details>
+
+## 🔗 Related
+
+[Jump to End](Jump-to-End) · [Show Mode](Show-Mode) · [Switch List Cue](Switch-List-Cue) · [Undo Go](Undo-Go) · [Undo Go(normal)](Undo-Go-normal)
+
+[Running scripts](Running-Scripts) · [Configuration](Configuration) · [Troubleshooting](Troubleshooting) · [Contribute](Contributing)

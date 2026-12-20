@@ -1,0 +1,80 @@
+---
+title: "Add Section Heading"
+type: "script"
+category: "Tools"
+description: "Adds two Memo cues around the selection."
+version: "2.3 / 2.4"
+author: "Antonio Nunes"
+status: "unclassified"
+qlab: ["4", "5"]
+dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+permissions: ["Automation (QLab)"]
+separate_process: false
+tags: ["qlab", "script", "tools"]
+---
+
+[Home](Home)  ›  [Scripts](Scripts)
+
+# 🛠️ Add Section Heading
+
+Adds two Memo cues around the selection.
+
+`QLab 4` `QLab 5` · `v2.3` `v2.4` · [Unclassified](Compatibility)
+
+| Before you run | Setup |
+|---|---|
+| 🎯 Scope | Contiguous selection |
+| ▶️ Entry | [Add Section Heading](Recalls) |
+| ⚙️ Separate Process | false |
+| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+
+## 🚀 Quick start
+
+1. Select the first through last cue of a section.
+2. Enter the heading when prompted. Look for a Memo on each side of the selection.
+
+> ⚠️ Check continue modes at both boundaries before using GO.
+
+
+<details>
+<summary><strong>🔗 Recall settings · 1</strong></summary>
+
+| Source | Policy | Explicit values |
+|---|---|---|
+| [Add Section Heading](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Add%20Section%20Heading.applescript) | Inherited | `TARGET_LIST_NAME=""` |
+
+</details>
+
+<details>
+<summary><strong>⚙️ Configuration</strong></summary>
+
+[Library defaults](Configuration) for shared keys. A script or Recall can override them. Check the preset above before editing.
+
+| Key | Library value | Purpose |
+|---|---|---|
+| `TARGET_LIST_NAME` | `"Cue List"` | Destination list. In Add Cue an empty string keeps the current list |
+| `HEADING_POSITION` | `"section"` | Heading placement |
+| `MEMO_AUTO_CONTINUE` | `false` | Continue from the inserted Memo |
+| `SECTION_NAME` | `"==== New Section ===="` | Suggested heading text |
+
+</details>
+
+<details>
+<summary><strong>🛠️ Implementation and requirements</strong></summary>
+
+| Source | Version | Separate | Permissions | Dependencies |
+|---|---|---|---|---|
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Add%20Section%20Heading.applescript) | 2.3 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Add%20Section%20Heading.applescript) | 2.4 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+
+Author credits · Antonio Nunes
+
+Installed file · `Tools/Add Section Heading.scpt`
+
+</details>
+
+## 🔗 Related
+
+[Clean or Reset Cue Name](Clean-or-Reset-Cue-Name) · [Create Line Check Cues](Create-Line-Check-Cues) · [Move to Cut List](Move-to-Cut-List) · [Renumber select cues](Renumber-select-cues) · [SET COLOR BY TYPE](SET-COLOR-BY-TYPE) · [Sanitize Q Name](Sanitize-Q-Name) · [Show Selection](Show-Selection) · [Speaker Polarity Check](Speaker-Polarity-Check)
+
+[Running scripts](Running-Scripts) · [Configuration](Configuration) · [Troubleshooting](Troubleshooting) · [Contribute](Contributing)
