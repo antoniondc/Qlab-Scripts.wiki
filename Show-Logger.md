@@ -145,9 +145,15 @@ Hold a history entry to start selecting, then drag across entries. Shift-click s
 
 Use **Export** in a session to choose the data you need. Timing CSV summarizes splits. Full CSV preserves event details, including armed state and inferred associations. A blank armed field means unknown. JSON retains structured data. QLab Media Log estimates media use from recorded activity.
 
+### Session notes
+
+Click the speech bubble in Replay or Timeline to open **Session notes**. Opening the editor pauses replay. History links open the corresponding report directly in the editor. Save an empty field to remove a note. Escape cancels edits.
+
+Notes use browser storage for the local report. Moving the file, clearing browser data or switching browsers may hide or erase them. They are separate from the original recording. Select **Include session notes in PDF** to share them.
+
 ### Production PDF
 
-Open **Export**, choose all events, current filters or selected rows, then add optional production notes. Click **Print / Save PDF** and choose **Save as PDF** in the print dialog. Turn off browser headers and footers to omit the local path. Notes stay in this tab and are lost on reload. Counts and markers follow the selected scope. Recorder health and interruption lengths describe the entire session.
+Open **Export**, choose all events, current filters or selected rows, then add optional production notes. Click **Print / Save PDF** and choose **Save as PDF** in the print dialog. Turn off browser headers and footers to omit the local path. PDF-only production notes stay in this tab and are lost on reload. Counts and markers follow the selected scope. Recorder health and interruption lengths describe the entire session.
 
 The runtime lives in `~/Library/Application Support/QLab Show Logger/`. Set `EXPORT_SQLITE` or `EXPORT_JSONL` to true in `exports.json` before Report or Stop for additional copies. Internal SQLite recordings remain under `Sessions/<UUID>/Recordings` for recovery even when SQLite export is off.
 
