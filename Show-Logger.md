@@ -23,7 +23,7 @@ Use Show Logger to review a rehearsal, compare scene timings or investigate a mi
 2. From `Tools/Show Logger` in the project checkout, run `Instalar.command`. Keep the surrounding Scripts directory in place. With the intended workspace in front, run `Configurar Workspace.command` once. Setup creates a **Show Logger** cue list and leaves an existing list of that name intact.
 3. Run **Show Logger - Start**. During rehearsal, trigger a known cue and run **Report**. Check for the GO and the expected cue activity. A connection alone only confirms communication.
 4. Run **Marker** at a scene change. Use **Status** to update the session summary. Run **Stop** and wait for the final HTML and timing CSV in **Show Logs** beside the saved project.
-5. Open the HTML. Replay starts paused. Press **K** to play, then switch from **Sequence** to **Timeline** to inspect the underlying events.
+5. Open the HTML. Replay starts paused. Press **K** to play, then click **Sequence** to open **Timeline** to inspect the underlying events.
 
 ### Operator cues
 
@@ -52,9 +52,15 @@ For optional MIDI capture, list inputs with `swift midi.swift` and pass the chos
 
 ## Review the recording
 
-**Sequence** opens Replay. Its **Timeline** tab follows the filtered sequence in time order. **Triggers** isolates recorded actions such as GO, trigger messages and eligible control cues when available. A trigger alone cannot establish who pressed a button. **Workspace** shows the saved cue hierarchy when available.
+The main button reads **Sequence** in Replay and **Events** in the detailed Timeline. Click it to switch views. Its **Timeline** tab follows the filtered sequence in time order. **Triggers** isolates recorded actions such as GO, trigger messages and eligible control cues when available. A trigger alone cannot establish who pressed a button. **Workspace** shows the saved cue hierarchy when available.
 
-**Timeline** on the main switch opens the detailed table. Read the event number, local 24-hour clock, elapsed time, source, event, cue and details together. A GO can start a control cue that targets an Audio cue. Look for the Audio cue’s own `cue/start` and `cue/stop` to check its reported activity. A playhead change only tells you where the next cue was positioned. Dimmed cues indicate a disarmed state. Older marker associations labelled probable are estimates.
+![Replay with the second GO and active audio in the example session](Imagens/Screenshots/show-logger-replay.png)
+
+### Timeline and Events
+
+The **Timeline** heading above **Events** identifies the detailed table. Read the event number, local 24-hour clock, elapsed time, source, event, cue and details together. A GO can start a control cue that targets an Audio cue. Look for the Audio cue’s own `cue/start` and `cue/stop` to check its reported activity. A playhead change only tells you where the next cue was positioned. Dimmed cues indicate a disarmed state. Older marker associations labelled probable are estimates.
+
+![Timeline with the Events button and chronological cue activity](Imagens/Screenshots/show-logger-timeline.png)
 
 | Preset | Use it to inspect |
 |---|---|
@@ -88,6 +94,24 @@ In the detailed table, Shift-click or drag to select a range and Command-click t
 The GO and PANIC counters follow recorded actions. The sidebar tracks active and recently stopped audio. **◆ Playhead** identifies the last reported position, **GO** marks the last GO and **▶** shows activity. If no position was recorded, the playhead may be unknown. Auto follows the relevant cue list. Use the list menu to inspect a different list.
 
 Read number, type, cue, target, pre-wait, duration, post-wait and continue in cue order. Indentation shows group membership. Cue colors and disarmed shading reflect the saved version. A down arrow means auto-continue and a flagged arrow means auto-follow. An approximate duration carries ≈, infinite playback uses ∞ and unavailable values use a dash.
+
+### Group cues
+
+![Five group modes with their child cues, saved targets and playhead in a demo workspace](Imagens/Screenshots/show-logger-workspace.png)
+
+Click a Group row to collapse or expand its children. With the row focused, use Return or Space. The outline encloses the whole group. **Target** shows the saved group mode. Compare the two blue groups in the example.
+
+| Mode | Outline | What happens on GO |
+|---|---|---|
+| Timeline | Green, square | Children start together, subject to their waits. |
+| Playlist | Orange, square | Children play in sequence according to playlist settings. |
+| Start first and enter | Blue, rounded | The first child starts and the playhead moves into the group. |
+| Start first | Blue, square | The first child starts and the playhead moves past the group. |
+| Start random | Purple, square | QLab chooses a child at random. |
+
+Replay follows recorded events. It does not run playlist logic or draw a new random choice. See the [QLab Group cue reference](https://qlab.app/docs/v5/fundamentals/group-cues/).
+
+Older reports may lack group modes. **Mode unknown** preserves that uncertainty. In reconstructed archives, **≈** before a mode indicates matching values for the same cue ID in surrounding saves. A change between those saves remains possible.
 
 **Only saved changes are available.** Hover over the workspace UUID to check the source and timestamp. At final export the logger reads compatible saved projects and backups offline. It checks **Backups** and the project’s **… backups** folder for matching workspace IDs. It uses the latest eligible version at or before session start and eligible revisions during the session. File modification times approximate when changes took effect. Unsaved edits and missing playhead events cannot be recovered. Two recordings of one show can therefore display different cue lists.
 
