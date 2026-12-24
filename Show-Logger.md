@@ -64,7 +64,7 @@ The **Timeline** heading above **Events** identifies the detailed table. Read th
 
 | Preset | Use it to inspect |
 |---|---|
-| Essential | Show milestones and key actions |
+| Essential | Show milestones, key actions and Wait starts and stops |
 | Media | Media activity and targets |
 | Controls | Cues and commands that operate the show |
 | Diagnostics | Recorder health and connection events |
@@ -135,6 +135,8 @@ Click **Failures** to isolate flagged entries. Hover over the counter for queue,
 
 For a reproducible test, record the QLab and macOS versions, expected result, observed symptom, elapsed time and nearest marker. Switch to **All** and save the rows immediately before and after the incident. Keep the original recording for comparison.
 
+When a stop has a matching start, the detailed Timeline shows the elapsed interval and starting row number. This interval includes any pauses. Use Controls or All to inspect non-media cues. A stop alone does not distinguish a natural end from a manual interruption.
+
 ## History and exports
 
 Click **QLab Show Logger** in the breadcrumb for local history grouped by project. Click the project name for that show’s recordings. History displays a failure count only when positive. The UUID link can open the project through the installed launcher. **Opening a workspace may automatically trigger cues.** Check the path before confirming or press Escape to cancel.
@@ -142,6 +144,10 @@ Click **QLab Show Logger** in the breadcrumb for local history grouped by projec
 Hold a history entry to start selecting, then drag across entries. Shift-click selects a range and Command-click toggles entries. Use Command+A or the select-all control for the whole list. Escape clears selection. The export toolbar stays available briefly after deselection. Choose **Combined** for one output or **Individual** for separate sessions.
 
 Use **Export** in a session to choose the data you need. Timing CSV summarizes splits. Full CSV preserves event details, including armed state and inferred associations. A blank armed field means unknown. JSON retains structured data. QLab Media Log estimates media use from recorded activity.
+
+### Production PDF
+
+Open **Export**, choose all events, current filters or selected rows, then add optional production notes. Click **Print / Save PDF** and choose **Save as PDF** in the print dialog. Turn off browser headers and footers to omit the local path. Notes stay in this tab and are lost on reload. Counts and markers follow the selected scope. Recorder health and interruption lengths describe the entire session.
 
 The runtime lives in `~/Library/Application Support/QLab Show Logger/`. Set `EXPORT_SQLITE` or `EXPORT_JSONL` to true in `exports.json` before Report or Stop for additional copies. Internal SQLite recordings remain under `Sessions/<UUID>/Recordings` for recovery even when SQLite export is off.
 
