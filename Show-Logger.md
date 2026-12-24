@@ -147,9 +147,13 @@ Use **Export** in a session to choose the data you need. Timing CSV summarizes s
 
 ### Session notes
 
-Click the speech bubble in Replay or Timeline to open **Session notes**. Opening the editor pauses replay. History links open the corresponding report directly in the editor. Save an empty field to remove a note. Escape cancels edits.
+Run **Show Logger - Stop** outside Show Mode. Once recording and export finish, the launcher offers **Save** or **Skip**. Escape skips the note. Show Mode always suppresses this prompt. To disable it elsewhere, set `ASK_FOR_NOTES` to `false` in `~/Library/Application Support/QLab Show Logger/exports.json`. This setting defaults to true.
 
-Notes use browser storage for the local report. Moving the file, clearing browser data or switching browsers may hide or erase them. They are separate from the original recording. Select **Include session notes in PDF** to share them.
+Use the speech bubble in Replay, Timeline or history to read a note. **Edit in database** opens the native editor on the recording Mac. Save up to 3,000 characters or clear the text and save to delete it. Reload the HTML after saving. Previous browser-only notes appear as drafts in their original browser. Copy them into the native editor to transfer them.
+
+The internal SQLite recording stores the note separately from events. Saving also updates the matching HTML and existing SQLite export. Copy the refreshed HTML for offline reading on another computer. Previously shared copies do not update automatically. Re-export from SQLite to produce a fresh report if a destination was offline.
+
+**Privacy** — The HTML and SQLite contain the saved note even when the PDF option is off. Check its contents before sharing.
 
 ### Production PDF
 
