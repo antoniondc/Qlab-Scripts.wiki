@@ -70,7 +70,7 @@ The **Timeline** heading above **Events** identifies the detailed table. Read th
 | Diagnostics | Recorder health and connection events |
 | All | The complete event stream, including technical messages |
 
-Both views share filters and compact mode. Narrow a preset by source, event, cue type or search text. The browser remembers choices per preset where local storage is available. Use the **Events** count to return to All. Compact mode keeps rows at a fixed height and hides extra controls. Restore controls to expand selected text or choose a workspace list manually.
+Both views share filters and compact mode. Narrow a preset by source, event, cue type or search text. The browser remembers choices per preset where local storage is available. Click the **Events** count to return to All. The count shows all matching events immediately, even while the table loads rows in batches. Compact mode keeps rows at a fixed height and hides extra controls. Restore controls to expand selected text or choose a workspace list manually.
 
 ### Navigation
 
@@ -99,7 +99,7 @@ Read number, type, cue, target, pre-wait, duration, post-wait and continue in cu
 
 ![Five group modes with their child cues, saved targets and playhead in a demo workspace](Imagens/Screenshots/show-logger-workspace.png)
 
-Click a Group row to collapse or expand its children. With the row focused, use Return or Space. The outline encloses the whole group. **Target** shows the saved group mode. Compare the two blue groups in the example.
+Click a Group row to collapse or expand its children. With the row focused, use Return or Space. The outline encloses the whole group. **Continue** shows the saved group mode alongside any continuation arrow. **Target** stays available for cue and file references. Compare the two blue groups in the example.
 
 | Mode | Outline | What happens on GO |
 |---|---|---|
