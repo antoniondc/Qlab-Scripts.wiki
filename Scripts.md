@@ -64,6 +64,7 @@ Choose a task or find a [Recall by name](Recalls). Check [version coverage](Comp
 | [Renumber select cues](Renumber-select-cues) | Ordered selection |
 | [Sanitize Q Name](Sanitize-Q-Name) | File-derived cue names |
 | [SET COLOR BY TYPE](SET-COLOR-BY-TYPE) | Cues by type |
+| [Show Logger](Show-Logger) | QLab 5 session recording, Timeline and Replay |
 | [Show Selection](Show-Selection) | Show and cast control groups |
 | [Speaker Polarity Check](Speaker-Polarity-Check) | QLab 4 test setup |
 
