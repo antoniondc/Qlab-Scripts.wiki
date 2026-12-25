@@ -49,3 +49,9 @@
 - [Project](Project)
 - [Roadmap](Roadmap)
 - [QLab 3](QLab-3)
+
+- [Startup Scripts](Startup-Scripts)
+- [Cue Expiration](Cue-Expiration)
+- [Devamp Beat Grid](Devamp-Beat-Grid)
+
+- [Optional tools](Optional-Tools)

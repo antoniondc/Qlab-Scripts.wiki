@@ -162,3 +162,8 @@ Open **Export**, choose all events, current filters or selected rows, then add o
 The runtime lives in `~/Library/Application Support/QLab Show Logger/`. Set `EXPORT_SQLITE` or `EXPORT_JSONL` to true in `exports.json` before Report or Stop for additional copies. Internal SQLite recordings remain under `Sessions/<UUID>/Recordings` for recovery even when SQLite export is off.
 
 Review files before sharing. Reports may contain local paths, identifiers, operator notes and saved cues that never ran. The visual replay does not require the original media.
+
+
+## Manager installation
+
+Use Manager 0.1.25 with the complete repository. Runtime is managed in the library; existing Sessions and customized exports.json are preserved. QLab 5 only; configure OSC and test the recorder per workspace.

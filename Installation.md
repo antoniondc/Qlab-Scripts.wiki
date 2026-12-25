@@ -7,7 +7,7 @@ type: "guide"
 
 # 📥 Install the suite
 
-Use **QLab Advanced Scripts Manager 0.1.11**. Choose the same QLab major version you will use to run the scripts. Both versions share one installation folder.
+Open `Tools/QLab Advanced Scripts Manager 0.1.25.app` or [build the Manager](Building). Choose the same QLab major version you will use to run the scripts. Both versions share one installation folder.
 
 ![Manager Settings with QLab 5 detected and Recall sources enabled](Imagens/Screenshots/settings.svg)
 

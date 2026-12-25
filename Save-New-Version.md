@@ -3,11 +3,11 @@ title: "Save New Version"
 type: "script"
 category: "Files"
 description: "Saves a new workspace version with an incremented version number."
-version: "3.0"
+version: "3.0.1"
 author: "Ben Smith"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab), Automation (Finder), Read/write access to project files"]
 separate_process: true
 tags: ["qlab", "script", "files"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "files"]
 
 Saves a new workspace version with an incremented version number.
 
-`QLab 4` `QLab 5` · `v3.0` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v3.0.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Saved workspace |
 | ▶️ Entry | [Save New Version](Recalls) · Edit only |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,8 +50,8 @@ Saves a new workspace version with an incremented version number.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Files/Save%20New%20Version.applescript) | 3.0 | true | Automation (QLab), Automation (Finder), Read/write access to project files | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Files/Save%20New%20Version.applescript) | 3.0 | true | Automation (QLab), Automation (Finder), Read/write access to project files | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Files/Save%20New%20Version.applescript) | 3.0.1 | true | Automation (QLab), Automation (Finder), Read/write access to project files | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Files/Save%20New%20Version.applescript) | 3.0.1 | true | Automation (QLab), Automation (Finder), Read/write access to project files | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Ben Smith
 

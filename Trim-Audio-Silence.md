@@ -3,11 +3,11 @@ title: "Trim Audio Silence"
 type: "script"
 category: "Cue"
 description: "Trims selected audio cues with adaptive or manual thresholds."
-version: "1.7 (2025-07-27) / 1.9.1"
+version: "1.10.0"
 author: "Mic Pool (adapted by Antonio Nunes)"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+, Workspace cues DETECT and RMS", "Applescript Utilities.scpt 1.9.1+, FFmpeg"]
+dependencies: ["Applescript Utilities.scpt 1.16.0+, FFmpeg"]
 permissions: ["Automation (QLab)"]
 separate_process: true
 tags: ["qlab", "script", "cue"]
@@ -19,14 +19,18 @@ tags: ["qlab", "script", "cue"]
 
 Trims selected audio cues with adaptive or manual thresholds.
 
-`QLab 4` `QLab 5` · `v1.7 (2025-07-27)` `v1.9.1` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.10.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Audio cues |
 | ▶️ Entry | [Trim Audio Silence](Recalls) · Edit only |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+, Workspace cues DETECT and RMS / [Utilities](Utilities) 1.9.1+, FFmpeg |
+| 📦 Requires | See the implementation table below for each QLab version. |
+
+## Before analysis
+
+Check the count of selected Audio and Video cues in the confirmation. Lower monitoring levels before proceeding. Cancel leaves the selection unprocessed.
 
 ## 🚀 Quick start
 
@@ -67,8 +71,8 @@ Trims selected audio cues with adaptive or manual thresholds.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Time%20%26%20Loops/Trim%20Audio%20Silence.applescript) | 1.7 (2025-07-27) | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+, Workspace cues DETECT and RMS |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Time%20%26%20Loops/Trim%20Audio%20Silence.applescript) | 1.9.1 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.1+, FFmpeg |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Time%20%26%20Loops/Trim%20Audio%20Silence.applescript) | 1.10.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.16.0+, Workspace cues DETECT and RMS, ffmpeg (video) |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Time%20%26%20Loops/Trim%20Audio%20Silence.applescript) | 1.10.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.16.0+, FFmpeg |
 
 Author credits · Mic Pool (adapted by Antonio Nunes)
 

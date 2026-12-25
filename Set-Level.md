@@ -3,11 +3,11 @@ title: "Set Level"
 type: "script"
 category: "Cue"
 description: "Sets absolute or relative levels for selected cues and matrix channels."
-version: "1.3"
+version: "1.4.0"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.16.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: true
 tags: ["qlab", "script", "cue"]
@@ -19,16 +19,20 @@ tags: ["qlab", "script", "cue"]
 
 Sets absolute or relative levels for selected cues and matrix channels.
 
-`QLab 4` `QLab 5` · `v1.3` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.4.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Audio matrix on selected cues |
 | ▶️ Entry | [9 presets](Recalls) |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 [Locate master and input controls](Audio-Matrix)
+
+## Direct targets and input
+
+The prompt displays the current mode. Enter `!-10` to set −10 dB or `@-10` to subtract 10 dB. A plain number keeps the configured mode. A Start cue can control its direct Audio, Video, Mic or Fade target. A shared target is processed once. Groups and additional links are skipped.
 
 ## 🚀 Quick start
 
@@ -75,8 +79,8 @@ See [Audio matrix](Audio-Matrix) for coordinates and absolute vs relative change
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Audio%20Level/Set%20Level.applescript) | 1.3 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Audio%20Level/Set%20Level.applescript) | 1.3 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Audio%20Level/Set%20Level.applescript) | 1.4.0 | true | Automation (QLab) | Applescript Utilities.scpt 1.16.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Audio%20Level/Set%20Level.applescript) | 1.4.0 | true | Automation (QLab) | Applescript Utilities.scpt 1.16.0+ |
 
 Author credits · Antonio Nunes
 
@@ -88,6 +92,6 @@ Initializers · `initLevelConfig()`
 
 ## 🔗 Related
 
-[Audio Convert](Audio-Convert) · [Route cues to template](Route-cues-to-template)
+[Media Convert](Media-Convert) · [Route cues to template](Route-cues-to-template)
 
 [Running scripts](Running-Scripts) · [Configuration](Configuration) · [Troubleshooting](Troubleshooting) · [Contribute](Contributing)

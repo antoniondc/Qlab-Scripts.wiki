@@ -3,11 +3,11 @@ title: "Move to Cut List"
 type: "script"
 category: "Tools"
 description: "Moves selected cues to the cut list and disables their triggers."
-version: "5 / 5.1"
+version: "5.2.0"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.16.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "tools"]
@@ -19,14 +19,20 @@ tags: ["qlab", "script", "tools"]
 
 Moves selected cues to the cut list and disables their triggers.
 
-`QLab 4` `QLab 5` · `v5` `v5.1` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v5.2.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Selected cues |
 | ▶️ Entry | [Move to Cut List](Recalls) · Edit only |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
+
+## Restoring a cue
+
+Run the Recall on a cue in the Cut List to restore it. The script uses the saved list and group IDs, then the following sibling, preceding sibling or stored index to locate the insertion point. If the original group is missing, the cue stays in the Cut List. A conflicting cue number also blocks the move.
+
+Keep the `ORIG_` fields in Notes. They include the armed state and enable flags for MIDI, hotkey, timecode and wall clock. Check the position and triggers before GO. If saved flags are missing, the cue is armed and unknown trigger states are left unchanged.
 
 ## 🚀 Quick start
 
@@ -62,8 +68,8 @@ Moves selected cues to the cut list and disables their triggers.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Move%20to%20Cut%20List.applescript) | 5 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Move%20to%20Cut%20List.applescript) | 5.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Move%20to%20Cut%20List.applescript) | 5.2.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.16.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Move%20to%20Cut%20List.applescript) | 5.2.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.16.0+ |
 
 Author credits · Antonio Nunes
 

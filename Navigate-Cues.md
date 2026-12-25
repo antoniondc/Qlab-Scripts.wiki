@@ -3,11 +3,11 @@ title: "Navigate Cues"
 type: "script"
 category: "View"
 description: "Selects cues by state, color, output or shared target."
-version: "3.6"
+version: "3.6.1"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "view"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "view"]
 
 Selects cues by state, color, output or shared target.
 
-`QLab 4` `QLab 5` · `v3.6` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v3.6.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Cue filter or reference cue |
 | ▶️ Entry | [9 presets](Recalls) · Edit only |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -75,8 +75,8 @@ Selects cues by state, color, output or shared target.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Navigate%20Cues.applescript) | 3.6 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Navigate%20Cues.applescript) | 3.6 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Navigate%20Cues.applescript) | 3.6.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Navigate%20Cues.applescript) | 3.6.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 

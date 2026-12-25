@@ -3,11 +3,11 @@ title: "Shuffles child cues inside a Group"
 type: "script"
 category: "SFX Variations"
 description: "Shuffles child cues and configures auto-follow playback."
-version: "1.3.0"
+version: "1.3.1"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: true
 tags: ["qlab", "script", "sfx-variations"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "sfx-variations"]
 
 Shuffles child cues and configures auto-follow playback.
 
-`QLab 4` `QLab 5` · `v1.3.0` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.3.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Numbered Group cue |
 | ▶️ Entry | [Shuffles child cues inside a Group](Recalls) |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,8 +50,8 @@ Shuffles child cues and configures auto-follow playback.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/SFX%20Variations/Shuffles%20child%20cues%20inside%20a%20Group.applescript) | 1.3.0 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/SFX%20Variations/Shuffles%20child%20cues%20inside%20a%20Group.applescript) | 1.3.0 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/SFX%20Variations/Shuffles%20child%20cues%20inside%20a%20Group.applescript) | 1.3.1 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/SFX%20Variations/Shuffles%20child%20cues%20inside%20a%20Group.applescript) | 1.3.1 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 

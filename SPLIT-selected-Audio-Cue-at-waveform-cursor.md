@@ -3,11 +3,11 @@ title: "SPLIT selected Audio Cue at waveform cursor"
 type: "script"
 category: "Cue"
 description: "Splits the selected audio cue at the waveform cursor."
-version: "1.0"
+version: "1.1.0"
 author: "Unknown"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.16.0+"]
 permissions: ["Automation (QLab), Automation (System Events), Accessibility"]
 separate_process: true
 tags: ["qlab", "script", "cue"]
@@ -19,14 +19,18 @@ tags: ["qlab", "script", "cue"]
 
 Splits the selected audio cue at the waveform cursor.
 
-`QLab 4` `QLab 5` · `v1.0` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.1.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | One Audio cue |
 | ▶️ Entry | [SPLIT selected Audio Cue at waveform cursor](Recalls) · Edit only |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
+
+## Segment boundaries
+
+Select one Audio cue, place the cursor strictly inside the playback range and keep QLab in front. The action uses Copy and Paste, verifies the new cue and keeps the original start and end limits across two segments. The original ends where the copy starts. Check both markers before playback.
 
 ## 🚀 Quick start
 
@@ -50,8 +54,8 @@ Splits the selected audio cue at the waveform cursor.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Time%20%26%20Loops/SPLIT%20selected%20Audio%20Cue%20at%20waveform%20cursor.applescript) | 1.0 | true | Automation (QLab), Automation (System Events), Accessibility | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Time%20%26%20Loops/SPLIT%20selected%20Audio%20Cue%20at%20waveform%20cursor.applescript) | 1.0 | true | Automation (QLab), Automation (System Events), Accessibility | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Time%20%26%20Loops/SPLIT%20selected%20Audio%20Cue%20at%20waveform%20cursor.applescript) | 1.1.0 | true | Automation (QLab), Automation (System Events), Accessibility | Applescript Utilities.scpt 1.16.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Time%20%26%20Loops/SPLIT%20selected%20Audio%20Cue%20at%20waveform%20cursor.applescript) | 1.1.0 | true | Automation (QLab), Automation (System Events), Accessibility | Applescript Utilities.scpt 1.16.0+ |
 
 Author credits · Unknown
 

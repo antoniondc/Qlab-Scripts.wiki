@@ -7,7 +7,7 @@ type: "guide"
 
 # 📦 Applescript Utilities
 
-Shared AppleScript library · **1.9.1** · Installed at `~/Library/Script Libraries/Qlab/Applescript Utilities.scpt`.
+Shared AppleScript library · **1.16.0** · Installed at `~/Library/Script Libraries/Qlab/Applescript Utilities.scpt`.
 
 | Call | Use |
 |---|---|
@@ -25,3 +25,8 @@ Shared AppleScript library · **1.9.1** · Installed at `~/Library/Script Librar
 Context positions are application ID, workspace ID and workspace reference. A caller that knows the originating workspace can provide `ORIGIN_WORKSPACE_ID` before dispatch. Avoid hard-coded IDs in reusable files.
 
 Prefer the relevant `init…Config()` handlers over the compatibility entry point `initGlobals()`. See [Default values](Defaults), [Architecture](Architecture) and [source](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Applescript%20Utilities.applescript).
+
+
+## Startup configuration
+
+Startup Scripts 1.0.2 uses TARGET_LIST_NAME for the configuration Memo. STARTUP_LIST_NAME remains a legacy alias; the canonical value wins when both are provided. The initializer does not change TARGET_LIST_NAME for unrelated scripts.

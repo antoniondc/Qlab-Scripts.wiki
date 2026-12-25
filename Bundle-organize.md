@@ -3,11 +3,11 @@ title: "Bundle & organize"
 type: "script"
 category: "Files"
 description: "Copies or moves workspace media into organized folders."
-version: "1.1"
+version: "1.2.0"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.16.0+, MediaTools.py, Python 3"]
 permissions: ["Automation (QLab), Read/write access to project files"]
 separate_process: true
 tags: ["qlab", "script", "files"]
@@ -19,14 +19,18 @@ tags: ["qlab", "script", "files"]
 
 Copies or moves workspace media into organized folders.
 
-`QLab 4` `QLab 5` · `v1.1` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.2.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Workspace media |
 | ▶️ Entry | [Bundle & organize](Recalls) · Edit only |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
+
+## Filename conflicts
+
+The tool compares the contents of files with matching names. It reuses identical files and adds a numbered suffix for different files. For media moved inside the project, it updates the cue targets and verifies the copy before sending the misplaced original to the Trash.
 
 ## 🚀 Quick start
 
@@ -50,8 +54,8 @@ Copies or moves workspace media into organized folders.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Files/Bundle%20%26%20organize.applescript) | 1.1 | true | Automation (QLab), Read/write access to project files | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Files/Bundle%20%26%20organize.applescript) | 1.1 | true | Automation (QLab), Read/write access to project files | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Files/Bundle%20%26%20organize.applescript) | 1.2.0 | true | Automation (QLab), Read/write access to project files | Applescript Utilities.scpt 1.16.0+, MediaTools.py, Python 3 |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Files/Bundle%20%26%20organize.applescript) | 1.2.0 | true | Automation (QLab), Read/write access to project files | Applescript Utilities.scpt 1.16.0+, MediaTools.py, Python 3 |
 
 Author credits · Antonio Nunes
 
@@ -64,3 +68,7 @@ Installed file · `Files/Bundle & organize.scpt`
 [Import and export csv](Import-and-export-csv) · [Label files in use](Label-files-in-use) · [Save New Version](Save-New-Version)
 
 [Running scripts](Running-Scripts) · [Configuration](Configuration) · [Troubleshooting](Troubleshooting) · [Contribute](Contributing)
+
+## Optional Bundle Manager
+
+The installed V4 and V5 action is 1.2.0. The separate [Bundle Manager](Optional-Tools) directory contains a QLab 5 candidate (2.1.1) with copy verification and collision handling. The normal Recall still calls 1.2.0.

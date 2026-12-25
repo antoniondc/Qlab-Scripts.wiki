@@ -9,7 +9,7 @@ type: "guide"
 
 ## Documentation snapshot
 
-This edition describes Manager **0.1.11**, Utilities **1.9.1** and the local QLab 4 and 5 source trees. The [matrix](Compatibility) records individual versions. Local development files can precede publication on the [repository](https://github.com/antoniondc/Qlab-Scripts).
+This edition describes Manager **0.1.25**, Utilities **1.16.0** and the local QLab 4 and 5 source trees. The [matrix](Compatibility) records individual versions. Local development files can precede publication on the [repository](https://github.com/antoniondc/Qlab-Scripts).
 
 ## Credits
 

@@ -3,12 +3,12 @@ title: "Add Cue"
 type: "script"
 category: "Cue"
 description: "Creates a cue using the configured type, target and cue list."
-version: "4.4.2"
+version: "5.0.0"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4.7+", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+, Set Level.scpt"]
-permissions: ["Automation (QLab)"]
+dependencies: ["Applescript Utilities.scpt 1.16.0+, Set Level.scpt"]
+permissions: ["Automation (QLab), Accessibility for the Curve inspector"]
 separate_process: true
 tags: ["qlab", "script", "cue"]
 ---
@@ -19,14 +19,40 @@ tags: ["qlab", "script", "cue"]
 
 Creates a cue using the configured type, target and cue list.
 
-`QLab 4.7+` `QLab 5` · `v4.4.2` · [Unclassified](Compatibility)
+`QLab 4.7+` `QLab 5` · `v5.0.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | One or more cues |
-| ▶️ Entry | [26 presets](Recalls) · Edit only |
+| ▶️ Entry | [27 presets](Recalls) · Edit only |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+, [Set Level](Set-Level) |
+| 📦 Requires | See the implementation table below for each QLab version. |
+
+### Fade curves in QLab 5
+
+Add Cue 4.9.0 creates a new Fade for each selected target. In **Add Cue - Fade**, **Fade In** or **Fade Out**, put these settings before the Utilities call. If your Recall predates these options, declare the variables once with the other globals.
+
+```applescript
+global FADE_CURVE, FADE_DOMAIN, FADE_INTENSITY
+set FADE_CURVE to "Custom Curve"
+set FADE_DOMAIN to "Slider"
+```
+
+| Setting | Effect |
+|---|---|
+| `FADE_CURVE` | Choose `S-Curve`, `Custom Curve`, `Parametric Curve` or `Linear Curve`. Blank or `normal` leaves the new Fade at its workspace defaults. |
+| `FADE_DOMAIN` | Choose `Slider`, `Decibel` or `Linear` for audio levels. Leave blank to keep the default. |
+| `FADE_INTENSITY` | For `Parametric Curve` only, use a number such as `1.5`. Omit it to keep the default. |
+
+**Custom Curve** selects the native shape in the Curve inspector. Edit its points there. Add Cue leaves the clipboard untouched and skips all preset folders and reserves. Existing groups can stay in the workspace.
+
+Use Utilities 1.12.0 or later with the current Recalls. Keep QLab 5 in front with Accessibility enabled for Inspector automation. If the inspector reports an error after creation, inspect the existing Fade before retrying. QLab 4 creates a standard Fade and ignores the three QLab 5 inspector settings.
+
+## Destination and Fade settings
+
+Keep `TARGET_LIST_NAME` empty to work in the original list. A named destination must be unique. When creation is disabled, a missing list cancels the action with a warning. `ADD_CUE_POPUP` asks for a destination. `SHOW_NOTIFICATIONS` controls completion notices. In QLab 5, `SKIP_IF_DISARMED` defaults to false.
+
+`FADE_POPUP` accepts `"off"`, `"simple"` for duration or `"advanced"` for duration, mode, stop, level and matrix. V5 also offers curve, domain and parametric intensity. Boolean true selects simple and false selects off. Negative destination levels use FadeOut. Zero or higher uses FadeIn. Stopping adds “and Stop”. For example, `Q001 - AÇÃO - *Deixa*` becomes `Q001 - FadeOut and Stop - AÇÃO - *Deixa*` at −120 dB with stop enabled.
 
 ## 🚀 Quick start
 
@@ -64,10 +90,11 @@ Keep the absolute level and stop setting. Verify duration in the resulting Fade 
 </details>
 
 <details>
-<summary><strong>🔗 Recall settings · 26</strong></summary>
+<summary><strong>🔗 Recall settings · 27</strong></summary>
 
 | Source | Policy | Explicit values |
 |---|---|---|
+| [Add Cue](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Add%20Cue.applescript) | Edit only | Choose type interactively |
 | [Add Cue - Arm](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Add%20Cue%20-%20Arm.applescript) | Edit only | `TARGET_LIST_NAME="", CUE_TYPE="arm"` |
 | [Add Cue - Audio](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Add%20Cue%20-%20Audio.applescript) | Edit only | `TARGET_LIST_NAME="", CUE_TYPE="audio"` |
 | [Add Cue - Camera](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/Recall%20Script/Add%20Cue%20-%20Camera.applescript) | Edit only | `TARGET_LIST_NAME="", CUE_TYPE="camera"` |
@@ -109,21 +136,19 @@ Keep the absolute level and stop setting. Verify duration in the resulting Fade 
 | `TARGET_LIST_NAME` | `"Cue List"` | Destination list. In Add Cue an empty string keeps the current list |
 | `CUE_TYPE` | `"start"` | New cue type, for example audio, start, fade or group |
 | `CREATE_LIST_IF_MISSING` | `true` | Create an absent destination |
-| `ADD_CUE_POPUP` | `true` | Show cue creation notifications |
-| `RESTORE_ORIGINAL_LIST` | `true` | Return to the starting list |
+| `ADD_CUE_POPUP` | `false` | Ask for a list |
+| `SHOW_NOTIFICATIONS` | `true` | Show completion notices |
+| `SKIP_IF_DISARMED` | `false` | Skip disarmed cues in QLab 5 |
 | `SET_CUE_ARMED` | `true` | Arm new cues |
 | `SET_CUE_AUTOLOAD` | `false` | Enable automatic loading |
 | `SET_CUE_FLAGGED` | `false` | Flag new cues |
 | `SET_CUE_CONTINUE` | `"do_not_continue"` | Use do_not_continue, auto_continue or auto_follow |
-| `SKIP_IF_LIST_EXISTS` | `true` | Skip existing list or cart creation |
 | `FADE_DURATION` | `6` | Fade length in seconds |
 | `FADE_MODE` | `"absolute"` | Absolute destination or relative change |
 | `FADE_STOP_TARGET` | `false` | Enable stopping the target at the end |
-| `FADE_POPUP` | `false` | Ask for the duration |
+| `FADE_POPUP` | `false` | Off, simple or advanced |
 | `LEVEL_MATRIX_LIST` | `{{0, 0}}` | Matrix positions. {{0, 0}} addresses the master |
 | `LEVEL_DB` | `0` | Gain or delta in dB |
-| `RELATIVE_MODE` | `false` | Apply a change relative to existing values |
-| `LEVEL_POPUP` | `false` | Ask for a level when supported |
 | `GROUP_POPUP` | Off when omitted | Ask for a group name |
 
 </details>
@@ -133,8 +158,8 @@ Keep the absolute level and stop setting. Verify duration in the resulting Fade 
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4.7+](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Add%20Cue.applescript) | 4.4.2 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+, Set Level.scpt |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Add%20Cue.applescript) | 4.4.2 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+, Set Level.scpt |
+| [QLab 4.7+](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Add%20Cue.applescript) | 5.0.0 | true | Automation (QLab) | Applescript Utilities.scpt 1.16.0+, Set Level.scpt |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Add%20Cue.applescript) | 5.0.0 | true | Automation (QLab), Accessibility for the Curve inspector | Applescript Utilities.scpt 1.16.0+, Set Level.scpt |
 
 Author credits · Antonio Nunes
 
@@ -145,3 +170,7 @@ Initializers · `initCueConfig()`, `initFadeConfig()`, `initLevelConfig()`
 </details>
 
 [Running scripts](Running-Scripts) · [Configuration](Configuration) · [Troubleshooting](Troubleshooting) · [Contribute](Contributing)
+
+## Target and level controls
+
+`USE_DIRECT_SELECTION_TARGET` uses the selected cue itself. When false, the action tries its cue target first. `RELATIVE_MODE` controls the [Set Level](Set-Level) adjustment. Use `FADE_MODE` for relative or absolute fades.

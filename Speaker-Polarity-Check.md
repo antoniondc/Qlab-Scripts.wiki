@@ -3,11 +3,11 @@ title: "Speaker Polarity Check"
 type: "script"
 category: "Tools"
 description: "Runs a speaker polarity check using test audio."
-version: "1.0"
+version: "1.0.1"
 author: "Ben Smith"
 status: "unclassified"
 qlab: ["4"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+, Polarity test audio, Polarity Checker"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+, Polarity test audio, Polarity Checker"]
 permissions: ["Automation (QLab)"]
 separate_process: true
 tags: ["qlab", "script", "tools"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "tools"]
 
 Runs a speaker polarity check using test audio.
 
-`QLab 4` · `v1.0` · [Unclassified](Compatibility)
+`QLab 4` · `v1.0.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | QLab 4 test setup |
 | ▶️ Entry | [Direct execution](Running-Scripts) |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+, Polarity test audio, Polarity Checker |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -41,7 +41,7 @@ Runs a speaker polarity check using test audio.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Speaker%20Polarity%20Check.applescript) | 1.0 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+, Polarity test audio, Polarity Checker |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Speaker%20Polarity%20Check.applescript) | 1.0.1 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+, Polarity test audio, Polarity Checker |
 
 Author credits · Ben Smith
 

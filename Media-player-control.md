@@ -3,11 +3,11 @@ title: "Media player control"
 type: "script"
 category: "Control"
 description: "Controls playback in the selected media player."
-version: "2.6"
+version: "2.6.1"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+, Spotify, TIDAL, VLC or Music"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+, Spotify, TIDAL, VLC or Music"]
 permissions: ["Automation (QLab), Automation (System Events), Accessibility, Automation (Spotify, TIDAL, VLC or Music)"]
 separate_process: false
 tags: ["qlab", "script", "control"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "control"]
 
 Controls playback in the selected media player.
 
-`QLab 4` `QLab 5` · `v2.6` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v2.6.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | External player |
 | ▶️ Entry | [Universal QLab Media Controller](Recalls) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+, Spotify, TIDAL, VLC or Music |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -72,8 +72,8 @@ Controls playback in the selected media player.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Control/Applications/Media%20player%20control.applescript) | 2.6 | false | Automation (QLab), Automation (System Events), Accessibility, Automation (Spotify, TIDAL, VLC or Music) | Applescript Utilities.scpt 1.9.0+, Spotify, TIDAL, VLC or Music |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Control/Applications/Media%20player%20control.applescript) | 2.6 | false | Automation (QLab), Automation (System Events), Accessibility, Automation (Spotify, TIDAL, VLC or Music) | Applescript Utilities.scpt 1.9.0+, Spotify, TIDAL, VLC or Music |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Control/Applications/Media%20player%20control.applescript) | 2.6.1 | false | Automation (QLab), Automation (System Events), Accessibility, Automation (Spotify, TIDAL, VLC or Music) | Applescript Utilities.scpt 1.11.0+, Spotify, TIDAL, VLC or Music |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Control/Applications/Media%20player%20control.applescript) | 2.6.1 | false | Automation (QLab), Automation (System Events), Accessibility, Automation (Spotify, TIDAL, VLC or Music) | Applescript Utilities.scpt 1.11.0+, Spotify, TIDAL, VLC or Music |
 
 Author credits · Antonio Nunes
 

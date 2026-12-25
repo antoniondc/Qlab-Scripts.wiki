@@ -26,7 +26,7 @@ Sends the record shortcut to Logic Pro X and returns focus to QLab.
 | 🎯 Scope | Logic Pro project |
 | ▶️ Entry | [Record_logic](Recalls) · Edit only |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+, Logic Pro X |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 

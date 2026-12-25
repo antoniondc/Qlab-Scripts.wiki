@@ -26,7 +26,7 @@ Assigns colors according to cue type.
 | 🎯 Scope | Cues by type |
 | ▶️ Entry | [SET COLOR BY TYPE](Recalls) · Edit only |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 

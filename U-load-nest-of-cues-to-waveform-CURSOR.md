@@ -26,7 +26,7 @@ Loads nested cues at the waveform cursor position.
 | 🎯 Scope | Nested cue in QLab 4 |
 | ▶️ Entry | [Direct execution](Running-Scripts) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 

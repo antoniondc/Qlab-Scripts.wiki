@@ -3,11 +3,11 @@ title: "Reveal target audio file in finder"
 type: "script"
 category: "Cue"
 description: "Reveals the selected cue's file in Finder, following one cue target if needed."
-version: "2.3"
+version: "2.3.1"
 author: "Ben Smith (adapted & refactored by Antonio)"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab), Automation (Finder)"]
 separate_process: true
 tags: ["qlab", "script", "cue"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "cue"]
 
 Reveals the selected cue's file in Finder, following one cue target if needed.
 
-`QLab 4` `QLab 5` · `v2.3` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v2.3.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | A file cue or its controller |
 | ▶️ Entry | [Reveal target audio file in finder](Recalls) · Edit only |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,8 +50,8 @@ Reveals the selected cue's file in Finder, following one cue target if needed.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Basics/Reveal%20target%20audio%20file%20in%20finder.applescript) | 2.3 | true | Automation (QLab), Automation (Finder) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Basics/Reveal%20target%20audio%20file%20in%20finder.applescript) | 2.3 | true | Automation (QLab), Automation (Finder) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Basics/Reveal%20target%20audio%20file%20in%20finder.applescript) | 2.3.1 | true | Automation (QLab), Automation (Finder) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Basics/Reveal%20target%20audio%20file%20in%20finder.applescript) | 2.3.1 | true | Automation (QLab), Automation (Finder) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Ben Smith (adapted & refactored by Antonio)
 

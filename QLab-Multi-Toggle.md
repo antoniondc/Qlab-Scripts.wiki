@@ -3,11 +3,11 @@ title: "QLab Multi Toggle"
 type: "script"
 category: "Cue"
 description: "Toggles armed, flagged or auto-load states for multiple cues."
-version: "2024.10"
+version: "2024.11.0"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.16.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "cue"]
@@ -19,14 +19,18 @@ tags: ["qlab", "script", "cue"]
 
 Toggles armed, flagged or auto-load states for multiple cues.
 
-`QLab 4` `QLab 5` · `v2024.10` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v2024.11.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Selected or matching cues |
 | ▶️ Entry | [3 presets](Recalls) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
+
+## Search by number
+
+With `MULTITOGGLE_POPUP` enabled, enter `021,022,Teste3,Q93,AMB_399` to match exact cue numbers, including leading zeroes. A single number takes priority over a name. A single unmatched value uses the configured name search. The selection-only option limits both searches.
 
 ## 🚀 Quick start
 
@@ -67,8 +71,8 @@ Toggles armed, flagged or auto-load states for multiple cues.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Basics/QLab%20Multi%20Toggle.applescript) | 2024.10 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Basics/QLab%20Multi%20Toggle.applescript) | 2024.10 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Basics/QLab%20Multi%20Toggle.applescript) | 2024.11.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.16.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Basics/QLab%20Multi%20Toggle.applescript) | 2024.11.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.16.0+ |
 
 Author credits · Antonio Nunes
 

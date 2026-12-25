@@ -3,11 +3,11 @@ title: "Import and export csv"
 type: "script"
 category: "Files"
 description: "Transfers cue data between QLab and delimited text files."
-version: "2.1"
+version: "2.1.1"
 author: "Antonio Nunes, ChatGPT"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab), Automation (System Events), Read/write access to project files"]
 separate_process: false
 tags: ["qlab", "script", "files"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "files"]
 
 Transfers cue data between QLab and delimited text files.
 
-`QLab 4` `QLab 5` · `v2.1` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v2.1.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Workspace and delimited text |
 | ▶️ Entry | [Import and export csv](Recalls) · Edit only |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,8 +50,8 @@ Transfers cue data between QLab and delimited text files.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Files/Import%20and%20export%20csv.applescript) | 2.1 | false | Automation (QLab), Automation (System Events), Read/write access to project files | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Files/Import%20and%20export%20csv.applescript) | 2.1 | false | Automation (QLab), Automation (System Events), Read/write access to project files | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Files/Import%20and%20export%20csv.applescript) | 2.1.1 | false | Automation (QLab), Automation (System Events), Read/write access to project files | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Files/Import%20and%20export%20csv.applescript) | 2.1.1 | false | Automation (QLab), Automation (System Events), Read/write access to project files | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes, ChatGPT
 

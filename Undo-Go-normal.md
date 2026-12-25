@@ -3,11 +3,11 @@ title: "Undo Go(normal)"
 type: "script"
 category: "View"
 description: "Stops the previous GO sequence using the configured stop or panic action."
-version: "4.0"
+version: "4.0.2"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "view"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "view"]
 
 Stops the previous GO sequence using the configured stop or panic action.
 
-`QLab 4` `QLab 5` · `v4.0` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v4.0.2` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Previous GO sequence |
 | ▶️ Entry | [Undo Go Normal](Recalls) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,8 +50,8 @@ Stops the previous GO sequence using the configured stop or panic action.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Undo%20Go%28normal%29.applescript) | 4.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Undo%20Go%28normal%29.applescript) | 4.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Undo%20Go%28normal%29.applescript) | 4.0.2 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Undo%20Go%28normal%29.applescript) | 4.0.2 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 

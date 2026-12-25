@@ -3,11 +3,11 @@ title: "Sanitize Q Name"
 type: "script"
 category: "Tools"
 description: "Removes unwanted file extensions from cue names and optionally renumbers cues."
-version: "2.4"
+version: "2.4.1"
 author: "Antonio Nunes / Based on Sam Schloegel's work"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+, Renumber select cues.scpt (optional)"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+, Renumber select cues.scpt (optional)"]
 permissions: ["Automation (QLab)"]
 separate_process: true
 tags: ["qlab", "script", "tools"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "tools"]
 
 Removes unwanted file extensions from cue names and optionally renumbers cues.
 
-`QLab 4` `QLab 5` · `v2.4` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v2.4.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | File-derived cue names |
 | ▶️ Entry | [Sanitize Q Name](Recalls) · Edit only |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+, [Renumber select cues](Renumber-select-cues) (optional) |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -66,8 +66,8 @@ Removes unwanted file extensions from cue names and optionally renumbers cues.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Sanitize%20Q%20Name.applescript) | 2.4 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+, Renumber select cues.scpt (optional) |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Sanitize%20Q%20Name.applescript) | 2.4 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+, Renumber select cues.scpt (optional) |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Sanitize%20Q%20Name.applescript) | 2.4.1 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+, Renumber select cues.scpt (optional) |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Sanitize%20Q%20Name.applescript) | 2.4.1 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+, Renumber select cues.scpt (optional) |
 
 Author credits · Antonio Nunes / Based on Sam Schloegel's work
 

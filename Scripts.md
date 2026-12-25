@@ -13,6 +13,7 @@ Choose a task or find a [Recall by name](Recalls). Check [version coverage](Comp
 
 | Script | Works on |
 |---|---|
+| [Playhead](Playhead) | Next, Previous and Selected Cue in QLab 5 |
 | [Media player control](Media-player-control) | External player |
 | [Record_logic](Record-logic) | Logic Pro project |
 
@@ -21,14 +22,15 @@ Choose a task or find a [Recall by name](Recalls). Check [version coverage](Comp
 | Script | Works on |
 |---|---|
 | [Add Cue](Add-Cue) | One or more cues |
-| [Audio Convert](Audio-Convert) | Audio cues with readable files |
+| [Media Convert](Media-Convert) | Audio and Video cues with readable files |
 | [Cue Adjust Selection](Cue-Adjust-Selection) | Batch selection |
 | [Level Normalize](Level-Normalize) | Audio cues with measurable media |
 | [QLab Multi Toggle](QLab-Multi-Toggle) | Selected or matching cues |
 | [QLab Time & Loops Multi Toggle](QLab-Time-Loops-Multi-Toggle) | Time-capable cues |
 | [Re-Target Files](Re-Target-Files) | Audio or video file targets |
 | [Reveal target audio file in finder](Reveal-target-audio-file-in-finder) | A file cue or its controller |
-| [Route cues to template](Route-cues-to-template) | Selected cues and routing preset |
+| [Apply Cue Template](Apply-Cue-Template) | Selected cues and routing preset |
+| [Route cues to template](Route-cues-to-template) | Legacy alias |
 | [Set Color](Set-Color) | Cues or a cue list |
 | [Set Level](Set-Level) | Audio matrix on selected cues |
 | [Skip Disarmed Cues](Skip-Disarmed-Cues) | Playback position |
@@ -40,6 +42,7 @@ Choose a task or find a [Recall by name](Recalls). Check [version coverage](Comp
 
 | Script | Works on |
 |---|---|
+| [AutoSave](AutoSave) | QLab 4 workspace backups and helpers |
 | [Bundle & organize](Bundle-organize) | Workspace media |
 | [Import and export csv](Import-and-export-csv) | Workspace and delimited text |
 | [Label files in use](Label-files-in-use) | Files referenced by the workspace |
@@ -64,6 +67,9 @@ Choose a task or find a [Recall by name](Recalls). Check [version coverage](Comp
 | [Renumber select cues](Renumber-select-cues) | Ordered selection |
 | [Sanitize Q Name](Sanitize-Q-Name) | File-derived cue names |
 | [SET COLOR BY TYPE](SET-COLOR-BY-TYPE) | Cues by type |
+| [Startup Scripts](Startup-Scripts) | Startup sequence and configuration Memo |
+| [Cue Expiration](Cue-Expiration) | QLab 5 monitor and controls |
+| [Devamp Beat Grid](Devamp-Beat-Grid) | QLab 5 slice markers |
 | [Show Logger](Show-Logger) | QLab 5 session recording, Timeline and Replay |
 | [Show Selection](Show-Selection) | Show and cast control groups |
 | [Speaker Polarity Check](Speaker-Polarity-Check) | QLab 4 test setup |

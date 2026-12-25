@@ -3,11 +3,11 @@ title: "QLab Time & Loops Multi Toggle"
 type: "script"
 category: "Cue"
 description: "Adjusts timing, loops, playback rate and pitch for selected cues."
-version: "1.4"
+version: "1.4.1"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "cue"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "cue"]
 
 Adjusts timing, loops, playback rate and pitch for selected cues.
 
-`QLab 4` `QLab 5` · `v1.4` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.4.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Time-capable cues |
 | ▶️ Entry | [QLab Time & Loops Multi Toggle](Recalls) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -62,8 +62,8 @@ Adjusts timing, loops, playback rate and pitch for selected cues.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Time%20%26%20Loops/QLab%20Time%20%26%20Loops%20Multi%20Toggle.applescript) | 1.4 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Time%20%26%20Loops/QLab%20Time%20%26%20Loops%20Multi%20Toggle.applescript) | 1.4 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Time%20%26%20Loops/QLab%20Time%20%26%20Loops%20Multi%20Toggle.applescript) | 1.4.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Time%20%26%20Loops/QLab%20Time%20%26%20Loops%20Multi%20Toggle.applescript) | 1.4.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 

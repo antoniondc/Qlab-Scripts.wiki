@@ -3,11 +3,11 @@ title: "Switch List Cue"
 type: "script"
 category: "View"
 description: "Switches to a cue list by name or index."
-version: "1.1"
+version: "1.1.1"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "view"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "view"]
 
 Switches to a cue list by name or index.
 
-`QLab 4` `QLab 5` · `v1.1` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.1.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Named or indexed list |
 | ▶️ Entry | [8 presets](Recalls) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -70,8 +70,8 @@ Switches to a cue list by name or index.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Switch%20List%20Cue.applescript) | 1.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Switch%20List%20Cue.applescript) | 1.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Switch%20List%20Cue.applescript) | 1.1.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Switch%20List%20Cue.applescript) | 1.1.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 

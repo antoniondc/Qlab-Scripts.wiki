@@ -3,11 +3,11 @@ title: "Jump to End"
 type: "script"
 category: "View"
 description: "Starts the selected cue near its end."
-version: "1.0"
+version: "1.0.1"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "view"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "view"]
 
 Starts the selected cue near its end.
 
-`QLab 4` `QLab 5` · `v1.0` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.0.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Timed cues |
 | ▶️ Entry | [Jump to End](Recalls) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,8 +50,8 @@ Starts the selected cue near its end.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Jump%20to%20End.applescript) | 1.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Jump%20to%20End.applescript) | 1.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/View/Jump%20to%20End.applescript) | 1.0.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Jump%20to%20End.applescript) | 1.0.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 

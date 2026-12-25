@@ -18,4 +18,4 @@ QLab 5 copies use `.qlab5template`. The plan can include `audio/Frog.aiff` and a
 
 Create a new project from the desired template. Check patch assignments, available cue types, trigger conflicts and any workspace-open actions before putting outputs online. Test [routing presets](Route-cues-to-template) separately.
 
-A template update affects future projects. For an existing workspace use [Scan Workspace](Updates).
+A template update affects future projects. For an existing workspace use [Review Recalls](Updates).

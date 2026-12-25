@@ -3,11 +3,11 @@ title: "Level Normalize"
 type: "script"
 category: "Cue"
 description: "Measures loudness and adjusts selected audio cues to a reference LUFS level."
-version: "2024.3"
+version: "2024.8.0"
 author: "Mic pool + Refatorado por Antonio"
 status: "unclassified"
 qlab: ["4.7+", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+, Set Level.scpt, r128x-cli, Audio Convert.scpt (optional)"]
+dependencies: ["Applescript Utilities.scpt 1.16.0+, r128x-cli, FFmpeg (video), MediaTools.py, Python 3"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "cue"]
@@ -19,14 +19,18 @@ tags: ["qlab", "script", "cue"]
 
 Measures loudness and adjusts selected audio cues to a reference LUFS level.
 
-`QLab 4.7+` `QLab 5` · `v2024.3` · [Unclassified](Compatibility)
+`QLab 4.7+` `QLab 5` · `v2024.8.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Audio cues with measurable media |
 | ▶️ Entry | [Level normalization](Recalls) · Edit only |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+, [Set Level](Set-Level), r128x-cli, [Audio Convert](Audio-Convert) (optional) |
+| 📦 Requires | See the implementation table below for each QLab version. |
+
+## Analysis files
+
+The cue keeps its original file target. When audio requires decoding, enable `AUTO_CONVERT_AUDIO` to retain a WAV in the project audio folder for analysis. The measured gain is applied to the original cue. The measurement line in Notes uses `LUFS:: -20,0 / Adjust:: -4,0`. Decimal formatting follows the Mac locale.
 
 ## 🚀 Quick start
 
@@ -63,8 +67,8 @@ Measures loudness and adjusts selected audio cues to a reference LUFS level.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4.7+](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Audio%20Level/Level%20Normalize/Level%20Normalize.applescript) | 2024.3 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+, Set Level.scpt, r128x-cli, Audio Convert.scpt (optional) |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Audio%20Level/Level%20Normalize/Level%20Normalize.applescript) | 2024.3 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+, Set Level.scpt, r128x-cli, Audio Convert.scpt (optional) |
+| [QLab 4.7+](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Audio%20Level/Level%20Normalize/Level%20Normalize.applescript) | 2024.8.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.16.0+, Set Level.scpt, r128x-cli, MediaTools.py, Python 3 |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Audio%20Level/Level%20Normalize/Level%20Normalize.applescript) | 2024.8.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.16.0+, r128x-cli, FFmpeg (video), MediaTools.py, Python 3 |
 
 Author credits · Mic pool + Refatorado por Antonio
 

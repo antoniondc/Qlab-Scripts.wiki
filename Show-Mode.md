@@ -3,12 +3,12 @@ title: "Show Mode"
 type: "script"
 category: "View"
 description: "Toggles the active workspace between Show Mode and Edit Mode."
-version: "1.0.0"
+version: "1.1.0"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
-permissions: ["Automation (QLab)"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
+permissions: ["Automation (QLab), local OSC control"]
 separate_process: false
 tags: ["qlab", "script", "view"]
 ---
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "view"]
 
 Toggles the active workspace between Show Mode and Edit Mode.
 
-`QLab 5` · `v1.0.0` · [Unclassified](Compatibility)
+`QLab 5` · `v1.1.0` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Front workspace in QLab 5 |
 | ▶️ Entry | [Show Mode](Recalls) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,7 +50,7 @@ Toggles the active workspace between Show Mode and Edit Mode.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Show%20Mode.applescript) | 1.0.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/View/Show%20Mode.applescript) | 1.1.0 | false | Automation (QLab), local OSC control | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 

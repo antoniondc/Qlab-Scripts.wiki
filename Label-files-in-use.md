@@ -3,11 +3,11 @@ title: "Label files in use"
 type: "script"
 category: "Files"
 description: "Labels files referenced by the workspace in Finder."
-version: "1.1"
+version: "1.1.1"
 author: "Ben Smith"
 status: "unclassified"
 qlab: ["4"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab), Automation (Finder), Read/write access to project files"]
 separate_process: true
 tags: ["qlab", "script", "files"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "files"]
 
 Labels files referenced by the workspace in Finder.
 
-`QLab 4` · `v1.1` · [Unclassified](Compatibility)
+`QLab 4` · `v1.1.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Files referenced by the workspace |
 | ▶️ Entry | [Direct execution](Running-Scripts) |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -41,7 +41,7 @@ Labels files referenced by the workspace in Finder.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Files/Label%20files%20in%20use.applescript) | 1.1 | true | Automation (QLab), Automation (Finder), Read/write access to project files | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Files/Label%20files%20in%20use.applescript) | 1.1.1 | true | Automation (QLab), Automation (Finder), Read/write access to project files | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Ben Smith
 

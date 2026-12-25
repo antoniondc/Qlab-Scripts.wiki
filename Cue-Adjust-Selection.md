@@ -3,11 +3,11 @@ title: "Cue Adjust Selection"
 type: "script"
 category: "Cue"
 description: "Adjusts properties of selected cues in a batch."
-version: "1.0.0"
+version: "1.0.1"
 author: "Unknown"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: true
 tags: ["qlab", "script", "cue"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "cue"]
 
 Adjusts properties of selected cues in a batch.
 
-`QLab 4` `QLab 5` · `v1.0.0` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.0.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Batch selection |
 | ▶️ Entry | [Cue Adjust Selection](Recalls) |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,8 +50,8 @@ Adjusts properties of selected cues in a batch.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Cue%20Adjust%20Selection.applescript) | 1.0.0 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Cue%20Adjust%20Selection.applescript) | 1.0.0 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Cue/Inspector/Cue%20Adjust%20Selection.applescript) | 1.0.1 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Cue/Inspector/Cue%20Adjust%20Selection.applescript) | 1.0.1 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Unknown
 

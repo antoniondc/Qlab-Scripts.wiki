@@ -2,12 +2,12 @@
 title: "Add Section Heading"
 type: "script"
 category: "Tools"
-description: "Adds two Memo cues around the selection."
-version: "2.3 / 2.4"
+description: "Adds a Memo before, after or at both ends of the selection."
+version: "2.3.1 / 2.4.2"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "tools"]
@@ -17,21 +17,21 @@ tags: ["qlab", "script", "tools"]
 
 # 🛠️ Add Section Heading
 
-Adds two Memo cues around the selection.
+Adds a Memo before, after or at both ends of the selection.
 
-`QLab 4` `QLab 5` · `v2.3` `v2.4` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v2.3.1` `v2.4.2` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Contiguous selection |
 | ▶️ Entry | [Add Section Heading](Recalls) |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
 1. Select the first through last cue of a section.
-2. Enter the heading when prompted. Look for a Memo on each side of the selection.
+2. Enter the heading when prompted. Check that the Memo positions match your Recall.
 
 > ⚠️ Check continue modes at both boundaries before using GO.
 
@@ -64,14 +64,18 @@ Adds two Memo cues around the selection.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Add%20Section%20Heading.applescript) | 2.3 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Add%20Section%20Heading.applescript) | 2.4 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Add%20Section%20Heading.applescript) | 2.3.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Add%20Section%20Heading.applescript) | 2.4.2 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 
 Installed file · `Tools/Add Section Heading.scpt`
 
 </details>
+
+## Placement in QLab 5
+
+In the Recall, set `HEADING_POSITION` to `"before"` for one opening Memo, `"after"` for one closing Memo or `"section"` for both. Remove the leading `--` to activate the assignment. With no explicit position, V5 surrounds the selection. `SECTION_NAME` supplies the initial text and `MEMO_AUTO_CONTINUE` controls continuation.
 
 ## 🔗 Related
 

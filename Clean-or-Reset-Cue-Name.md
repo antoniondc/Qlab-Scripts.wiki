@@ -3,11 +3,11 @@ title: "Clean or Reset Cue Name"
 type: "script"
 category: "Tools"
 description: "Cleans cue names or restores their defaults."
-version: "1.0"
+version: "1.0.1"
 author: "Antonio Nunes"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: false
 tags: ["qlab", "script", "tools"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "tools"]
 
 Cleans cue names or restores their defaults.
 
-`QLab 4` `QLab 5` · `v1.0` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v1.0.1` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Named cues |
 | ▶️ Entry | [Clean or Reset Cue Name](Recalls) · Edit only |
 | ⚙️ Separate Process | false |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -50,8 +50,8 @@ Cleans cue names or restores their defaults.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Clean%20or%20Reset%20Cue%20Name.applescript) | 1.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Clean%20or%20Reset%20Cue%20Name.applescript) | 1.0 | false | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Clean%20or%20Reset%20Cue%20Name.applescript) | 1.0.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Clean%20or%20Reset%20Cue%20Name.applescript) | 1.0.1 | false | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes
 

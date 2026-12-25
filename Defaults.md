@@ -18,17 +18,17 @@ Shared fallback values from Utilities. Check the script page for the settings it
 | `TARGET_LIST_NAME` | `"Cue List"` | Destination list. In Add Cue an empty string keeps the current list |
 | `CUE_TYPE` | `"start"` | New cue type, for example audio, start, fade or group |
 | `CREATE_LIST_IF_MISSING` | `true` | Create an absent destination |
-| `ADD_CUE_POPUP` | `true` | Show cue creation notifications |
-| `RESTORE_ORIGINAL_LIST` | `true` | Return to the starting list |
+| `ADD_CUE_POPUP` | `false` | Ask for a list |
+| `SHOW_NOTIFICATIONS` | `true` | Show completion notices |
+| `SKIP_IF_DISARMED` | `false` | Skip disarmed cues in QLab 5 |
 | `SET_CUE_ARMED` | `true` | Arm new cues |
 | `SET_CUE_AUTOLOAD` | `false` | Enable automatic loading |
 | `SET_CUE_FLAGGED` | `false` | Flag new cues |
 | `SET_CUE_CONTINUE` | `"do_not_continue"` | Use do_not_continue, auto_continue or auto_follow |
-| `SKIP_IF_LIST_EXISTS` | `true` | Skip existing list or cart creation |
 | `FADE_DURATION` | `6` | Fade length in seconds |
 | `FADE_MODE` | `"absolute"` | Absolute destination or relative change |
 | `FADE_STOP_TARGET` | `false` | Enable stopping the target at the end |
-| `FADE_POPUP` | `false` | Ask for the duration |
+| `FADE_POPUP` | `false` | Off, simple or advanced |
 | `FORBIDDEN_EXTENSIONS` | `{".aaf", ".mp4", ".mov"}` | Filename suffixes to strip |
 | `NORMALIZE_TO_LOWER` | `true` | Convert names to lowercase |
 | `REMOVE_DOUBLE_SPACES` | `true` | Collapse repeated spaces |
@@ -60,10 +60,10 @@ Shared fallback values from Utilities. Check the script page for the settings it
 | `END_PAD_MS` | `50` | Keep this many milliseconds after detected audio |
 | `START_THRESHOLD_DB` | `-40` | Manual start detection level in dB |
 | `END_THRESHOLD_DB` | `-45` | Manual end detection level in dB |
-| `TARGET_FORMAT` | `"wav"` | Output format such as wav, aif, flac or mp3 |
-| `BIT_DEPTH` | `24` | Output sample precision in bits |
-| `SAMPLE_RATE` | `48000` | Samples per second |
-| `PREFERRED_TOOL` | `"afconvert"` | Requested conversion tool, subject to format support |
+| `TARGET_FORMAT` | `"auto"` | Output format such as wav, aif, flac or mp3 |
+| `BIT_DEPTH` | `"auto"` | Output sample precision in bits |
+| `SAMPLE_RATE` | `"auto"` | Samples per second |
+| `PREFERRED_TOOL` | `"auto"` | Requested conversion tool, subject to format support |
 | `AUTO_CONVERT_AUDIO` | `true` | Permit conversion of unsupported media |
 | `USER_APP` | `"None"` | Player to control |
 | `USER_MODE` | `"complete"` | Simple or complete control interface |

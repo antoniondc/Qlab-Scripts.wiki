@@ -3,11 +3,11 @@ title: "Create Line Check Cues"
 type: "script"
 category: "Tools"
 description: "Builds a line check group in the target cue list."
-version: "4.3.2"
+version: "4.3.3"
 author: "Antonio Nunes / Based on Ben Smith & Rich Walsh"
 status: "unclassified"
 qlab: ["4", "5"]
-dependencies: ["Applescript Utilities.scpt 1.9.0+"]
+dependencies: ["Applescript Utilities.scpt 1.11.0+"]
 permissions: ["Automation (QLab)"]
 separate_process: true
 tags: ["qlab", "script", "tools"]
@@ -19,14 +19,14 @@ tags: ["qlab", "script", "tools"]
 
 Builds a line check group in the target cue list.
 
-`QLab 4` `QLab 5` · `v4.3.2` · [Unclassified](Compatibility)
+`QLab 4` `QLab 5` · `v4.3.3` · [Unclassified](Compatibility)
 
 | Before you run | Setup |
 |---|---|
 | 🎯 Scope | Audio outputs and destination list |
 | ▶️ Entry | [Create Line Check Cues](Recalls) · Edit only |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 
@@ -65,8 +65,8 @@ Builds a line check group in the target cue list.
 
 | Source | Version | Separate | Permissions | Dependencies |
 |---|---|---|---|---|
-| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Create%20Line%20Check%20Cues.applescript) | 4.3.2 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
-| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Create%20Line%20Check%20Cues.applescript) | 4.3.2 | true | Automation (QLab) | Applescript Utilities.scpt 1.9.0+ |
+| [QLab 4](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V4/Tools/Create%20Line%20Check%20Cues.applescript) | 4.3.3 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
+| [QLab 5](https://github.com/antoniondc/Qlab-Scripts/blob/master/Scripts/V5/Tools/Create%20Line%20Check%20Cues.applescript) | 4.3.3 | true | Automation (QLab) | Applescript Utilities.scpt 1.11.0+ |
 
 Author credits · Antonio Nunes / Based on Ben Smith & Rich Walsh
 

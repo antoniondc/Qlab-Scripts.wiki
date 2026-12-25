@@ -9,15 +9,15 @@ type: "guide"
 
 ## QLab 5 · Manager
 
-![Manager Workspace panel before scanning or importing](Imagens/Screenshots/workspace.svg)
+Save a rehearsal copy, switch to Edit mode, stop active cues and select the destination list.
 
-*If the scan names a different workspace, stop and bring the intended QLab window forward before proceeding.*
+1. Choose **Workspace → Review Recalls**. Check the workspace name. New presets and changed Script Cues appear together. Manager matches SCRIPT_ID when available and uses the cue name for sources without an ID.
+2. For one new item choose **Preview preset** and **Import preset…**. For an existing cue use **Show difference** and **Replace + Update**. Replacement overwrites customized assignments.
+3. Choose **Ignore** to skip an item until the next review. **Protect** excludes a preset from import and update across workspaces. Use **Unprotect** to enable it again.
+4. **Import New** creates eligible missing presets. **Update All** replaces eligible existing sources. Check the confirmation list and destination before proceeding.
+5. Verify the Script Cues and Separate Process settings, then save in QLab.
 
-Save a rehearsal workspace. Use Edit Mode, stop active and paused cues, select the destination list and insertion point, then keep that workspace in front.
-
-1. Open **Workspace → Scan Workspace**. Review missing names, especially renamed Recalls.
-2. Choose **Import Recalls** for missing installed sources. For individual files, enable **Settings → Show Import Files in Workspace** and choose **Import Files…**.
-3. Review the destination and names. Import only trusted files. Check the new Script Cues for errors and confirm **Separate Process** in the Inspector. Save in QLab after review.
+For a file outside the preset catalog, enable **Settings → Show Import Files in Workspace** and choose **Import Files…**.
 
 | File | What goes into the cue |
 |---|---|

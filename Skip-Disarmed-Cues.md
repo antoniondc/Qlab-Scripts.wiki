@@ -26,7 +26,7 @@ Sends GO and advances past disarmed cues.
 | 🎯 Scope | Playback position |
 | ▶️ Entry | [Skip Disarmed Cues](Recalls) |
 | ⚙️ Separate Process | true |
-| 📦 Requires | [Utilities](Utilities) 1.9.0+ |
+| 📦 Requires | See the implementation table below for each QLab version. |
 
 ## 🚀 Quick start
 

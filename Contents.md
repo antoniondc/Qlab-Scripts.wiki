@@ -57,3 +57,5 @@ type: "guide"
 - [Project](Project)
 - [Roadmap](Roadmap)
 - [QLab 3](QLab-3)
+
+[Optional tools](Optional-Tools) · [Startup](Startup-Scripts) · [Cue Expiration](Cue-Expiration) · [Playhead](Playhead) · [Devamp Beat Grid](Devamp-Beat-Grid)
